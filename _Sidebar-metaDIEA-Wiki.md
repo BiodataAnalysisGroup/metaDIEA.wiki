@@ -1,7 +1,7 @@
 - [Home](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki)
 - [metaDIEA Shiny App](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Meta-DE-Analysis---Shiny-App)
 - [Modelling](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Modelling-Scripts)
-- [Preparing]()
+- [Preparing](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Preparation-Scripts)
 - RNA-Seq pipelines
   - [Tophat]()
   - [RSEM]()
