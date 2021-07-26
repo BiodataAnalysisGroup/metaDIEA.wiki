@@ -5,7 +5,7 @@
 - RNA-Seq pipelines
   - [Tophat2](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-Tophat2-Pipeline)
   - [RSEM](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-RSEM-Pipeline)
-  - [Kallisto]()
+  - [Kallisto](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-Kallisto-Pipeline)
   - [Hisat2]()
   - [EBseq]()
   - [BitSeq]()
