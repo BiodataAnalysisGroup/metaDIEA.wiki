@@ -7,5 +7,5 @@
   - [RSEM](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-RSEM-Pipeline)
   - [Kallisto](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-Kallisto-Pipeline)
   - [Hisat2](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-Hisat2-StringTie-Pipeline)
-  - [EBseq]()
+  - [EBseq](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-EBSeq-Pipeline)
   - [BitSeq]()
