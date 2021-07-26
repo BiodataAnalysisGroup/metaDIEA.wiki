@@ -1,10 +1,11 @@
 - [Home](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki)
-- [Modelling](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Meta-DE-Analysis---Shiny-App)
-- Preparing
+- [metaDIEA Shiny App](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Meta-DE-Analysis---Shiny-App)
+- [Modelling](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Modelling-Scripts)
+- [Preparing]()
 - RNA-Seq pipelines
-  - Tophat
-  - RSEM
-  - Kallisto
-  - Hisat2
-  - EBseq
-  - BitSeq
+  - [Tophat]()
+  - [RSEM]()
+  - [Kallisto]()
+  - [Hisat2]()
+  - [EBseq]()
+  - [BitSeq]()
