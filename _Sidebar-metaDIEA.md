@@ -1,5 +1,5 @@
 - [Home](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki)
-- Modelling
+- [Modelling](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Meta-DE-Analysis---Shiny-App)
 - Preparing
 - RNA-Seq pipelines
   - Tophat
