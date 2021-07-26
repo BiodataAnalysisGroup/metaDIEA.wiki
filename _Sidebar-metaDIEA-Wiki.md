@@ -3,8 +3,8 @@
 - [Modelling](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Modelling-Scripts)
 - [Preparing](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Preparation-Scripts)
 - RNA-Seq pipelines
-  - [Tophat](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-Tophat2-Pipeline)
-  - [RSEM]()
+  - [Tophat2](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-Tophat2-Pipeline)
+  - [RSEM](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki/Dockerized-RSEM-Pipeline)
   - [Kallisto]()
   - [Hisat2]()
   - [EBseq]()
