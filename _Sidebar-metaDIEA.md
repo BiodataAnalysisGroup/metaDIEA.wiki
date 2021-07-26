@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/BiodataAnalysisGroup/metaDIEA/wiki)
 - Modelling
 - Preparing
 - RNA-Seq pipelines
